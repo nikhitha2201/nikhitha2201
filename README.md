@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Nikhitha </h1>
 <h3 align="center">Bioinformatician</h3>
-- 🔭 I’m currently working on **drug design for EGFR targets from Breast cancer datasets**
-- 👯 I’m looking to collaborate on **Bioinformatician roles**
+- 🔭 I’m currently working on drug design for EGFR targets from Breast cancer datasets
+- 👯 I’m looking to collaborate on Bioinformatician roles
 
-- 📫 How to reach me **nikhitha2201@gail.com**
+- 📫 How to reach me **nikhitha2201@gmail.com**
 - 📝 I regularly write articles on **https://www.linkedin.com/in/nikhitha-raghavaraju-2089621b4/**
 
 <div> <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/nikhitha-raju-2089621b4/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
